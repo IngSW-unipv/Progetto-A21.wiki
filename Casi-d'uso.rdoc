@@ -22,7 +22,8 @@ Requisiti speciali:
 = CASO D'USO CD2:    MULTI-PLAYER
   l'admin-player apre il gioco, avvia una sessione di gioco (sceglie numero giocatori, difficoltà,....) 
   e aspetta l'unione degli altri giocatori.
-  Successivamente la partita inizia; al termine i giocatori della sessione visualizzano il punteggio e tornano alla stanza. 
+  Successivamente la partita inizia; al termine i giocatori della sessione visualizzano il punteggio e 
+  tornano alla stanza. 
   In seguito possono decidere se abbandonare o giocare un altra partita.
 Problemi aperti:
   gestire la perdita di connessione
