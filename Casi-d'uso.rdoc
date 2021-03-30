@@ -1,4 +1,4 @@
-= CD1: SINGLE PLAYER
+=== CD1: SINGLE PLAYER
 
 PORTATA: GIOCO BREAKOUT
 
@@ -19,7 +19,7 @@ Requisiti speciali:
   1. tutti i giocatori necessitano di una tastiera e mouse
 
 
-= CD2: MULTI-PLAYER
+=== CD2: MULTI-PLAYER
   PORTATA: GIOCO BREAKOUT
 
   LIVELLO: Obiettivo giocatori
@@ -49,5 +49,5 @@ Requisiti speciali:
 Problemi aperti:
   *Gestire la perdita di connessione
 
-=CD3: BOT-PLAYER
+=== CD3: BOT-PLAYER
 caso opzionale...... #Trust the Process
