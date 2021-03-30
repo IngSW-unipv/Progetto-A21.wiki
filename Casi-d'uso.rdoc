@@ -1,4 +1,4 @@
-= CASO D'USO CD1:    SINGLE PLAYER
+= CASO D'USO CD1:    ((*SINGLE PLAYER*))
 
 PORTATA: GIOCO BREAKOUT
 
@@ -19,7 +19,7 @@ Requisiti speciali:
   2. tutti i giocatori necessitano di una tastiera e mouse
 
 
-= CASO D'USO CD2:    MULTI-PLAYER
+= CASO D'USO CD2:    ((*MULTI-PLAYER*))
   l'admin-player apre il gioco, avvia una sessione di gioco (sceglie numero giocatori, difficoltà,....) 
   e aspetta l'unione degli altri giocatori.
   Successivamente la partita inizia; al termine i giocatori della sessione visualizzano il punteggio e 
@@ -30,5 +30,5 @@ Problemi aperti:
 
 
 
-= CASO D'USO CD3:    BOT-PLAYER
+= CASO D'USO CD3:    ((*BOT-PLAYER*))
 caso opzionale......#Trust the Process
