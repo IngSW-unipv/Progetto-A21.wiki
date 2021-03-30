@@ -28,16 +28,16 @@ _____________________
   Attore primario: Player
 
   Stakeholders e interessi:
-    Admin Player: crea una stanza che può ospitare Guest Player
+    Host Player: crea una stanza che può ospitare Guest Player
     Guest Player: accede ad una stanza per giocare con altri player 
 
   Scenario principale di successo:
-  1. L'admin player apre il gioco 
-  2. L'admin avvia una sessione di gioco in multiplayer
-  3. L'admin sceglie il numero di giocatori
-  4. L'admin sceglie la difficoltà
-  5. L'admin aspetta l'unione di altri player alla stanza di gioco
-  6. L'admin avvia la partita
+  1. L'host player apre il gioco 
+  2. L'host avvia una sessione di gioco in multiplayer
+  3. L'host sceglie il numero di giocatori
+  4. L'host sceglie la difficoltà
+  5. L'host aspetta l'unione di altri player alla stanza di gioco
+  6. L'host avvia la partita
   7. Al termine della partita:
      7a. I player visualizzano il punteggio
      7b. I player tornano alla stanza di gioco
