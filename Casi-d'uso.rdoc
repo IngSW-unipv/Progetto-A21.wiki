@@ -16,7 +16,7 @@ Scenario principale di successo:
   4. quando la partita finisce il player osserva il suo punteggio e torna al menù
 
 Requisiti speciali:
-  1. fornire per la traccia del gioco sia una modalità grafica che una testuale
+  1. fornire per la traccia del gioco la modalità grafica
   2. tutti i giocatori necessitano di una tastiera e mouse
 
 
