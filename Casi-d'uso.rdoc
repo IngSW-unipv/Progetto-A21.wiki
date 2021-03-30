@@ -5,8 +5,10 @@ PORTATA: GIOCO BREAKOUT
 LIVELLO: Obiettivo giocatore
 
 Attore primario: player
+
 Stakeholders e interessi:
     vuole giocare facilmente all'applicazione
+
 Scenario principale di successo:
   1. un giocatore avvia il gioco e sceglie la modalità (livello)
   2. inizia la partita
