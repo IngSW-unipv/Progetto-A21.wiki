@@ -1,4 +1,4 @@
-CASO D'USO CD1:    SINGLE PLAYER
+= CASO D'USO CD1:    SINGLE PLAYER
 
 PORTATA: GIOCO BREAKOUT
 
@@ -15,4 +15,17 @@ Scenario principale di successo:
   3. quando la partita finisce il giocatore osserva il suo punteggio e torna al menù
 
 Requisiti speciali:
-   fornire per la traccia del gioco sia una modalità grafica che una testuale
+  1. fornire per la traccia del gioco sia una modalità grafica che una testuale
+  2. tutti i giocatori necessitano di una tastiera e mouse
+
+
+= CASO D'USO CD2:    MULTI-PLAYER
+  l'admin-player apre il gioco, avvia una sessione di gioco (sceglie numero giocatori, difficoltà,....) e aspetta l'unione degli altri giocatori.
+  Successivamente la partita inizia; al termine i giocatori della sessione visualizzano il punteggio e tornano alla stanza. In seguito possono decidere 
+  se abbandonare o giocare un altra partita.
+Problemi aperti:
+  gestire la perdita di connessione
+
+
+
+= CASO D'USO CD2:    MULTI-PLAYER
