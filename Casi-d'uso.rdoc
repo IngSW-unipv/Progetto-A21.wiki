@@ -10,7 +10,7 @@ Stakeholders e interessi:
     Player: vuole giocare all'applicazione
 
 Scenario principale di successo:
-  1. un giocatore avvia il gioco e sceglie la modalità (livello)
+  1. un giocatore avvia il gioco e sceglie la modalità (livello, tempo)
   2. inizia la partita
   3. quando la partita finisce il giocatore osserva il suo punteggio e torna al menù
 
