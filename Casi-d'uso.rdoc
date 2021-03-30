@@ -18,6 +18,7 @@ Scenario principale di successo:
 Requisiti speciali:
   1. tutti i giocatori necessitano di una tastiera e mouse
 
+_____________________
 
 === CD2: MULTI-PLAYER
   PORTATA: GIOCO BREAKOUT
@@ -48,6 +49,8 @@ Requisiti speciali:
 
 Problemi aperti:
   *Gestire la perdita di connessione
+
+_____________________
 
 === CD3: BOT-PLAYER
 caso opzionale...... #Trust the Process
