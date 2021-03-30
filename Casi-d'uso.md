@@ -1,6 +1,9 @@
-CASO D'USO CD1:    SINGLE PLAYER 
+CASO D'USO CD1:    SINGLE PLAYER
+
 PORTATA: GIOCO BREAKOUT
+
 LIVELLO: Obiettivo giocatore
+
 Attore primario: player
 Stakeholders e interessi:
     vuole giocare facilmente all'applicazione
