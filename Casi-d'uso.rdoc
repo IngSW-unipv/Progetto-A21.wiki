@@ -10,9 +10,10 @@ Stakeholders e interessi:
     Player: vuole giocare all'applicazione
 
 Scenario principale di successo:
-  1. un giocatore avvia il gioco e sceglie la modalità (livello, tempo)
-  2. inizia la partita
-  3. quando la partita finisce il giocatore osserva il suo punteggio e torna al menù
+  1. il player sceglie la modalità (livello, tempo)
+  2. il player avvia il gioco
+  3. inizia la partita
+  4. quando la partita finisce il player osserva il suo punteggio e torna al menù
 
 Requisiti speciali:
   1. fornire per la traccia del gioco sia una modalità grafica che una testuale
