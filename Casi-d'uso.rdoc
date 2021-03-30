@@ -49,6 +49,7 @@ _____________________
 
 Problemi aperti:
   *Gestire la perdita di connessione
+  *Matchmaking
 
 _____________________
 
