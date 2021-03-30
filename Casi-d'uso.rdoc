@@ -27,7 +27,9 @@ Requisiti speciali:
   In seguito possono decidere se abbandonare o giocare un altra partita.
 Problemi aperti:
   gestire la perdita di connessione
-
+Requisiti speciali:
+ 1. requisiti single-player 
+ 2. connessione di rete
 
 
 = CASO D'USO CD3:    BOT-PLAYER
