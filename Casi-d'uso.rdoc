@@ -10,10 +10,11 @@ Stakeholders e interessi:
     Player: vuole giocare all'applicazione
 
 Scenario principale di successo:
-  1. il player sceglie la modalità (livello, tempo)
-  2. il player avvia il gioco
-  3. inizia la partita
-  4. quando la partita finisce il player osserva il suo punteggio e torna al menù
+  1. Il player sceglie la modalità (livello, tempo)
+  2. Il player avvia la partita
+  3. Quando la partita finisce il player osserva il suo punteggio e può:
+      3a. Iniziare una nuova partita
+      3b. Tornare al menu
 
 Requisiti speciali:
   1. tutti i giocatori necessitano di una tastiera e mouse
