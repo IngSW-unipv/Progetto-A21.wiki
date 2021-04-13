@@ -22,7 +22,7 @@ Il programma deve:
 
 
 # 3. Requisiti di dominio
-
+// Regole del gioco (link?)
 
 
 
