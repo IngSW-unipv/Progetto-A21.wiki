@@ -1,4 +1,4 @@
-# Requisiti funzionali 
+# 1. Requisiti funzionali 
 
 Il programma deve:
 
@@ -6,18 +6,25 @@ Il programma deve:
 - Gestire la configurazione del gioco e le modalità (vite, mattoni, pallina, tempo)
 - Permettere la visualizzazione della classifica
 - Permette di giocare fino a 4 giocatori real-time online
-
-
 - Permette di giocare con giocatori artificiali (opzionale)
 
 
-# Requisiti non funzionali
+# 2. Requisiti non funzionali
 
-- Deve avere una grafica user-friendly 
-- Gioco Free To Play 
-- Ha bisogno di una JRE 
+## Requisiti di prodotto
 
-# Requisiti di dominio
+- Deve avere una grafica user-friendly
+- Gioco Free To Play
+
+## Requisiti organizzativi
+
+- Sarà sviluppato in Java
+
+
+# 3. Requisiti di dominio
+
+- 
+
 
 
 
