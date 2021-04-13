@@ -1,1 +1,1 @@
-![](https://discord.com/channels/823909945342427136/823909945342427141/831544717149470750)
+![img](https://media.discordapp.net/attachments/823909945342427141/831544716947619850/DiagrammadiClasseBreakout.png?width=705&height=561)
