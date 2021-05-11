@@ -1,1 +1,1 @@
-![nb](https://raw.githubusercontent.com/IngSW-unipv/Progetto-A21/main/Schermata%202021-04-20%20alle%2017.46.19.png)
+![nb](https://media.discordapp.net/attachments/823909945342427141/841687573729640458/Schermata_2021-04-20_alle_17.46.19.png?width=705&height=392)
