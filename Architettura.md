@@ -1,1 +1,0 @@
-![nb](https://media.discordapp.net/attachments/823909945342427141/841687573729640458/Schermata_2021-04-20_alle_17.46.19.png)
