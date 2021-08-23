@@ -1,10 +1,10 @@
 === CD1: SINGLE PLAYER
 
-PORTATA: GIOCO BREAKOUT
+ PORTATA: GIOCO BREAKOUT
 
-LIVELLO: Obiettivo giocatore
+ LIVELLO: Obiettivo giocatore
 
-Attore primario: Player
+ Attore primario: Player
 
 Stakeholders e interessi:
     Player: vuole giocare all'applicazione
@@ -19,7 +19,6 @@ Scenario principale di successo:
 Requisiti speciali:
   1. tutti i giocatori necessitano di una tastiera e mouse
 
-_____________________
 
 === CD2: MULTI-PLAYER
   PORTATA: GIOCO BREAKOUT
@@ -40,7 +39,7 @@ _____________________
   5. L'host aspetta l'unione di altri player alla stanza di gioco
   6. L'host avvia la partita
   7. Al termine della partita:
-     7a. I player visualizzano il punteggio
+     7a. I player visualizzano il punteggio totale della squadra
      7b. I player tornano alla stanza di gioco
   8. I player possono avviare una nuova partita oppure uscire dalla modalità multiplayer
 
@@ -48,11 +47,5 @@ _____________________
   1. requisiti single-player 
   2. connessione di rete
 
-Problemi aperti:
-  *Gestire la perdita di connessione
-  *Matchmaking
-
-_____________________
-
 === CD3: BOT-PLAYER (opzionale)
-Il giocatore dopo aver avviato il gioco può scegliere il numero di giocatori artificiali con cui giocare. 
+ Il giocatore dopo aver avviato il gioco gioca con un bot (AI) che aiuta il player a vincere il game. 
