@@ -1,4 +1,4 @@
-# 1. Requisiti funzionali 
+= 1. Requisiti funzionali 
 
 Il programma deve:
 
@@ -6,23 +6,35 @@ Il programma deve:
 - Gestire la configurazione del gioco e le modalità (vite, mattoni, pallina, tempo)
 - Permettere la visualizzazione della classifica
 - Permette di giocare fino a 4 giocatori real-time online
-- Permette di giocare con giocatori artificiali (opzionale)
+- Permette di giocare con giocatore artificiale
 
 
-# 2. Requisiti non funzionali
+=2. Requisiti non funzionali
+il sistema nel Multi-Player deve garantire un tempo di risposta real-time per tutti i giocatori connessi alla partita;  
 
-## Requisiti di prodotto
-
+== Requisiti di prodotto
 - Deve avere una grafica user-friendly
 - Gioco Free To Play
+- Deve essere il più stabile possibile, evitando bug e perdite di connessione
 
-## Requisiti organizzativi
+== Requisiti organizzativi
+- Sviluppato in Java
+- Architettura Client-Server
 
-- Sarà sviluppato in Java
+=3. Requisiti di dominio
+=== 3.1 elementi di gioco (da mettere nel Glossario????????????)
+  *Brick: devono esser colpiti tre volte per essere distrutti.
+  *Ball: (utilizzata per distruggere i brick e colpire i Power-Up.)Inizialmente si muove a velocità costante, può variare per effetto dei Power-Up
+  *Paddle: utilizzato per colpire la pallina
+  *Power-Up: (elementi che, se colpiti, modificano l'andamento normale del gioco) Sono di due tipi: aumentano la velocità della Ball, invertono i comandi 
+             per muovere il paddle)   
 
-
-==3. Requisiti di dominio
-
+=== Single Player
+     * inizia la partita??????????
+     * muove il paddle per colpire la pallina
+     * se la pallina finisce sotto al paddle, perde una vita. Dopo tre vite perse, il gioco finisce (game over)
+     * eliminati tutti i brick si passa al livello successivo
+      
 
 
 
