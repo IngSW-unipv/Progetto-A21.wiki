@@ -22,18 +22,17 @@ il sistema nel Multi-Player deve garantire un tempo di risposta real-time per tu
 - Architettura Client-Server
 
 =3. Requisiti di dominio
-=== 3.1 elementi di gioco (da mettere nel Glossario????????????)
-  *Brick: devono esser colpiti tre volte per essere distrutti.
-  *Ball: (utilizzata per distruggere i brick e colpire i Power-Up.)Inizialmente si muove a velocità costante, può variare per effetto dei Power-Up
-  *Paddle: utilizzato per colpire la pallina
-  *Power-Up: (elementi che, se colpiti, modificano l'andamento normale del gioco) Sono di due tipi: aumentano la velocità della Ball, invertono i comandi 
-             per muovere il paddle)   
+== 3.1 elementi di gioco 
+- Brick: devono esser colpiti tre volte per essere distrutti;
+- Ball: inizialmente si muove a velocità costante, può variare per effetto dei Power-Up;
+- Paddle: il suo comportamento può variare se si colpisce un Power-Up:
+- Power-Up: sono di due tipi: aumentano la velocità della Ball, invertono i comandi per muovere il paddle. 
 
 === Single Player
-     * inizia la partita??????????
-     * muove il paddle per colpire la pallina
-     * se la pallina finisce sotto al paddle, perde una vita. Dopo tre vite perse, il gioco finisce (game over)
-     * eliminati tutti i brick si passa al livello successivo
+- inizia la partita??????????
+- muove il paddle per colpire la pallina
+- se la pallina finisce sotto al paddle, perde una vita. Dopo tre vite perse, il gioco finisce (game over)
+- eliminati tutti i brick si passa al livello successivo
       
 
 
