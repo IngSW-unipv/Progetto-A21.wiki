@@ -21,8 +21,8 @@ Il programma deve:
 - Sarà sviluppato in Java
 
 
-# 3. Requisiti di dominio
-// Regole del gioco (link?)
+==3. Requisiti di dominio
+
 
 
 
