@@ -11,14 +11,14 @@
   nel gioco si hanno a disposizione N livelli.
   I livelli si differenziano in base a numero di brick, power-up, velocità della pallina.
 
-## Modalità di gioco - Multi Player
-In questa modalità, più giocatori possono giocare alla stessa partita, fino ad un massimo di 4 player. 
-I paddle dei vari giocatori sono posizionati:
-* 2 nella parte superiore dello schermo;
-* 2 nella parte inferiore dello schermo.
+== Modalità di gioco - Multi Player
+  In questa modalità, più giocatori possono giocare alla stessa partita, fino ad un massimo di 4 player. 
+  I paddle dei vari giocatori sono posizionati:
+   * 2 nella parte superiore dello schermo;
+   * 2 nella parte inferiore dello schermo.
 
-Lo scopo quindi è quello di aiutarsi a vicenda per eliminare tutti i brick.
+  Lo scopo quindi è quello di aiutarsi a vicenda per eliminare tutti i brick.
 
-## Modalità di gioco - Bot Player
-Questa modalità, collegata solo al Single Player, prevede un AI player (bot), che aiuta il player a vincere il game.
+==  Modalità di gioco - Bot Player
+  Questa modalità, collegata solo al Single Player, prevede un AI player (bot), che aiuta il player a vincere il game.
  
