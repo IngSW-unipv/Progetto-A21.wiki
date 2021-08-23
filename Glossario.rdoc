@@ -1,0 +1,6 @@
+= Glossario
+
+- Brick: devono esser colpiti tre volte per essere distrutti;
+- Ball: utilizzata per distruggere i brick e colpire i Power-Up;
+- Paddle: utilizzato per colpire la pallina;
+- Power-Up: elementi che, se colpiti, modificano l'andamento normale del gioco 
