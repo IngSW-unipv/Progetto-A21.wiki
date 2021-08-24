@@ -21,7 +21,7 @@ il sistema nel Multi-Player deve garantire un tempo di risposta real-time per tu
  - Sviluppato in Java
  - Architettura Client-Server
 
-=3. Requisiti di dominio
+=3. Requisiti di dominio ????????LEGGERE TEORIA, SU SLIDE CHIEDE DI SPECIFICARE ALTRE COSE??????
 == 3.1 Elementi di gioco 
  - Brick: devono esser colpiti tre volte per essere distrutti;
  - Ball: inizialmente si muove a velocità costante, può variare per effetto dei Power-Up;
@@ -32,7 +32,3 @@ il sistema nel Multi-Player deve garantire un tempo di risposta real-time per tu
  - se la pallina finisce sotto al paddle, perde una vita. Dopo tre vite perse, il gioco finisce (game over);
  - eliminati tutti i brick si passa al livello successivo;
  - power-up hanno durata di 10 sec.
-
-
-
-
