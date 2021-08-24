@@ -47,7 +47,7 @@ Requisiti speciali:
   2. connessione di rete.
 
 == CD3: BOT-PLAYER (opzionale)
-Tutte le informazioni scritte nel CD1: SINGLE-PLAYER, valgono anche in questo Caso d'uso (DC3).
+Tutte le informazioni scritte nel CD1: SINGLE-PLAYER, valgono anche in questo Caso d'uso (CD3).
 
 Scenario principale di successo:
  Il giocatore dopo aver avviato il gioco gioca con un bot (AI) che aiuta il player a vincere il game. 
