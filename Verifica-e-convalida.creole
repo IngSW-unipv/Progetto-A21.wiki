@@ -2,5 +2,5 @@ Per poter verificare il corretto funzionamento del programma bisogna seguire i s
 
 STEP 1:
 
-installare git sul proprio PC, seguire le istruzioni presenti [[https://github.com/git-guides/install-git|QUI (ISTRUZIONI ISTALLAZIONE GIT)]]
+installare git sul proprio PC, seguire le istruzioni presenti [[https://github.com/git-guides/install-git|QUI]]
 
