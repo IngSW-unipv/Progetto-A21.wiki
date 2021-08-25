@@ -1,3 +1,5 @@
+CONFIGURAZIONE DEL GIOCO
+
 Per poter verificare il corretto funzionamento del programma bisogna seguire i seguenti step:
 
 STEP 1:
