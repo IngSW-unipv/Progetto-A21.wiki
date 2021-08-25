@@ -13,4 +13,4 @@ View
 Controller
 
 
-![nb](https://cdn.discordapp.com/attachments/880214894337720341/880220482908069898/ARCHITETTURA-CLIENT-SERVER.png)
+https://cdn.discordapp.com/attachments/880214894337720341/880220482908069898/ARCHITETTURA-CLIENT-SERVER.png
