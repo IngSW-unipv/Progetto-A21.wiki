@@ -2,5 +2,25 @@ Per poter verificare il corretto funzionamento del programma bisogna seguire i s
 
 STEP 1:
 
-installare git sul proprio PC, seguire le istruzioni presenti [[https://github.com/git-guides/install-git|QUI]]
+installare git sul proprio PC, seguire le istruzioni presenti a questo link https://github.com/git-guides/install-git.
+
+STEP 2:
+
+effettuare un clone del repository : https://github.com/IngSW-unipv/Progetto-A21.git
+
+STEP 3: 
+
+Aprire la cartella di test e avviare l'esecuzione del programma 
+
+ATTENZIONE: Se si desidera giocare in multiplayer bisogna effettuare un clone del server : https://github.com/Corby25/BreakoutServer
+e avviare il server di gioco. 
+
+REQUISITO OBBLIGATORIO PER IL MULTIPLAYER: Aprire le porte esterne del proprio router dalla 2001 alla 2255. Questa operazione potrebbe essere evitata con connessioni da rete 4G o 5G opportunamente compatibili a seconda del provider.
+
+
+
+
+
+
+
 
