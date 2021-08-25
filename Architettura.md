@@ -12,5 +12,8 @@ le prime due fanno riferimento ad un gestore di gioco offline (Screen) che detie
 Per la modalità multiplayer invece è necessario che i singoli player si registrino dal server diventando così client effettivi. Una volta che la connessione è stata stabilita e dopo di che tutti i client sono entrati nella lobby, la partita inizia. La gestione della logica del gioco è affidata al server che invia continuamente tutti i dati della partita al client che grazie al gestore del multiplayer (MultiplayerScreen) li elabora permettendo alla view poi di disegnarli. 
 
 ## VIEW
+
+La gestione dell'interfaccia riguardo i menu viene gestita grazie al controller (BreakoutGame) che, seguendo il pattern controller, fa da mediatore tra l'interfaccia e i gestori del gioco. Mentre la gestione della grafica durante una partita viene effettuata dal gestore del gioco passando i vari oggetti da disegnare al Drawer.
+ 
  
 ![nb](https://cdn.discordapp.com/attachments/880214894337720341/880220482908069898/ARCHITETTURA-CLIENT-SERVER.png)
