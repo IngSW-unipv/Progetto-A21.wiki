@@ -13,12 +13,4 @@ Nel lato Server la nostra architettura è progettata tramite una logica MVC (Mod
 == Controller
 
 
-
-
-
-
-
-
-
-
-![nb](https://media.discordapp.net/attachments/823909945342427141/841687573729640458/Schermata_2021-04-20_alle_17.46.19.png)
+![nb](https://cdn.discordapp.com/attachments/880214894337720341/880220482908069898/ARCHITETTURA-CLIENT-SERVER.png)
