@@ -14,7 +14,14 @@ Per la modalità multiplayer invece è necessario che i singoli player si regist
 
 ## VIEW
 
+In questo progetto esistono 2 approcci di rappresentazione delle informazioni agli utenti. 
+Il primo fa riferimento alla rappresentazione dei vari menu (JPanel); prende in considerazione componenti statiche con cui l'iterazione da parte dell'utente è utile al fine della configurazione della partita. 
+Il secondo modello invece prende in considerazione il render di tutti gli oggetti grafici variabili (ScreenItem) che vengono disegnati 
+dalla classe Drawer controllata dal gestore del gioco (Screen). 
+
 La gestione dell'interfaccia riguardo i menu viene gestita grazie al controller (BreakoutGame) che, seguendo il pattern controller, fa da mediatore tra l'interfaccia e i gestori del gioco. Mentre la gestione della grafica durante una partita viene effettuata dal gestore del gioco passando i vari oggetti da disegnare al Drawer.
+
+
 
 # CLIENT - SERVER SCHEMA
 
