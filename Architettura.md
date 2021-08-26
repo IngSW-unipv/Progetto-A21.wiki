@@ -1,4 +1,5 @@
 L'architettura è stata predisposta seguendo i principi del Model-View-Controller che permette una migliore separazione delle competenze.
+Mentre per il multiplayer, ovvero la modalità che permette di giocare online con altri utenti, è basata su un approccio client-server secondo lo schema allegato.
 
 ### MODEL
 
@@ -14,6 +15,7 @@ Per la modalità multiplayer invece è necessario che i singoli player si regist
 ## VIEW
 
 La gestione dell'interfaccia riguardo i menu viene gestita grazie al controller (BreakoutGame) che, seguendo il pattern controller, fa da mediatore tra l'interfaccia e i gestori del gioco. Mentre la gestione della grafica durante una partita viene effettuata dal gestore del gioco passando i vari oggetti da disegnare al Drawer.
- 
- 
+
+# CLIENT - SERVER SCHEMA
+
 ![nb](https://cdn.discordapp.com/attachments/880214894337720341/880220482908069898/ARCHITETTURA-CLIENT-SERVER.png)
