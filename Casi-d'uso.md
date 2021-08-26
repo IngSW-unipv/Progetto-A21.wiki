@@ -28,8 +28,8 @@
 - Attore primario: Players
 
 - Stakeholders e interessi:
-    1. Host Player: crea una stanza che può ospitare Guest Player,
-    2. Guest Player: accede ad una stanza per giocare con altri player.
+ 1. Host Player: crea una stanza che può ospitare Guest Player,
+ 2. Guest Player: accede ad una stanza per giocare con altri player.
 
 - Scenario principale di successo:
 1. L'host player apre il gioco,
