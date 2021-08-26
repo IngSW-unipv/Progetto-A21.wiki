@@ -20,6 +20,24 @@ e avviare il server di gioco.
 REQUISITO OBBLIGATORIO PER IL MULTIPLAYER: Aprire le porte esterne del proprio router dalla 2001 alla 2255. Questa operazione potrebbe essere evitata con connessioni da rete 4G o 5G opportunamente compatibili a seconda del provider.
 
 
+## CLASSE DI TEST
+
+Nome classe: BreakoutGameTest
+
+Questo test si riferisce alla creazione di una lobby in modalità multiplayer. Permette di controllare se il numero di giocatori mancanti viene aggiornato in maniera corretta passando dal controllore di gioco, ovvero BreakoutGame. 
+
+Prima di iniziare il test, (@Before) viene inizializzato il controller e viene creato il pannello dedicato alla lobby. 
+Il test inizia decrementando una variabile (i) che simula il numero di giocatori mancanti. 
+
+i = 3 ... 2 ... 1
+
+Il test ha successo se il controllore inoltra correttamente l'aggiornamento dei giocatori mancanti all'interfaccia grafica che deve essere aggiornata in maniera corretta.
+
+Il test fallisce se il numero di giocatori mancanti al termine del test è diverso da 1 in quando significa che gli aggiornamenti non arrivano a destinazione in maniera corretta.
+
+
+assertTrue("SUCCESS", (p.getnMissingPlayer() == 1));
+
 
 
 
