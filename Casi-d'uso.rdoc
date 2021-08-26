@@ -46,8 +46,11 @@ Requisiti speciali:
   1. requisiti single-player; 
   2. connessione di rete.
 
-== CD3: BOT-PLAYER (opzionale)
+== CD3: BOT-PLAYER 
 Tutte le informazioni scritte nel CD1: SINGLE-PLAYER, valgono anche in questo Caso d'uso (CD3).
 
 Scenario principale di successo:
- Il giocatore dopo aver avviato il gioco gioca con un bot (AI) che aiuta il player a vincere il game. 
+ Il giocatore dopo aver avviato il gioco gioca con un bot (AI) che aiuta il player a vincere il game.
+ NB: il bot non è un NEMICO ma un alleato, quindi il punteggio totale mostrato sia in caso di sconfitta o vittoria è il punteggio  complessivo ottenuto da entrambi i giocatori. 
+
+ 
