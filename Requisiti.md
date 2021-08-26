@@ -1,4 +1,4 @@
-= 1. Requisiti funzionali 
+# 1. Requisiti funzionali 
 
  Il programma deve:
 
@@ -9,19 +9,19 @@
  - Permette di giocare con giocatore artificiale
 
 
-=2. Requisiti non funzionali
+# 2. Requisiti non funzionali
 il sistema nel Multi-Player deve garantire un tempo di risposta real-time per tutti i giocatori connessi alla partita;  
 
-==2.1 Requisiti di prodotto
+## 2.1 Requisiti di prodotto
  - Deve avere una grafica user-friendly
  - Gioco Free To Play
  - Deve essere il più stabile possibile, evitando bug e perdite di connessione
 
-==2.2 Requisiti organizzativi
+## 2.2 Requisiti organizzativi
  - Sviluppato in Java
  - Architettura Client-Server
 
-=3. Requisiti di dominio 
+## 3. Requisiti di dominio 
  - da 1 fino ad un massimo di 4 giocatori possono giocare a Breakout.
  - un giocatore non può giocare a più di una partita simultaneamente;
  - il giocatore, nel multiplayer, può essere host o joiner, non entrambi.
