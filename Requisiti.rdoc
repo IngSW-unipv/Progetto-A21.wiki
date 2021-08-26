@@ -23,5 +23,5 @@ il sistema nel Multi-Player deve garantire un tempo di risposta real-time per tu
 
 =3. Requisiti di dominio 
  - da 1 fino ad un massimo di 4 giocatori possono giocare a Breakout.
- - un giocatore può giocare ad una partita simultaneamente;
+ - un giocatore non può giocare a più di una partita simultaneamente;
  - il giocatore, nel multiplayer, può essere host o joiner, non entrambi.
