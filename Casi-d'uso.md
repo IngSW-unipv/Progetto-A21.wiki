@@ -1,10 +1,10 @@
-== CD1: SINGLE PLAYER
+# CD1: SINGLE PLAYER
 
- Portata: gioco Breakout;
+Portata: gioco Breakout;
 
- Livello: obiettivo giocatore;
+Livello: obiettivo giocatore;
 
- Attore primario: player.
+Attore primario: player.
 
 Stakeholders e interessi:
  Player: vuole giocare all'applicazione.
@@ -20,7 +20,7 @@ Requisiti speciali:
   1. tutti i giocatori necessitano di una tastiera e mouse.
 
 
-== CD2: MULTI-PLAYER
+# CD2: MULTI-PLAYER
  Portata: gioco Breakout
 
  Livello: Obiettivo giocatori
@@ -46,7 +46,7 @@ Requisiti speciali:
   1. requisiti single-player; 
   2. connessione di rete.
 
-== CD3: BOT-PLAYER 
+# CD3: BOT-PLAYER 
 Tutte le informazioni scritte nel CD1: SINGLE-PLAYER, valgono anche in questo Caso d'uso (CD3).
 
 Scenario principale di successo:
