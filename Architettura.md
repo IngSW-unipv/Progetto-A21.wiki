@@ -19,6 +19,7 @@ Il primo fa riferimento alla rappresentazione dei vari menu (JPanel); prende in 
 Il secondo modello invece prende in considerazione il render di tutti gli oggetti grafici variabili (ScreenItem) che vengono disegnati 
 dalla classe Drawer controllata dal gestore del gioco (Screen). 
 
+## CONTROLLER
 La gestione dell'interfaccia riguardo i menu viene gestita grazie al controller (BreakoutGame) che, seguendo il pattern controller, fa da mediatore tra l'interfaccia e i gestori del gioco. Mentre la gestione della grafica durante una partita viene effettuata dal gestore del gioco passando i vari oggetti da disegnare al Drawer.
 
 
