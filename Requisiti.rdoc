@@ -21,14 +21,7 @@ il sistema nel Multi-Player deve garantire un tempo di risposta real-time per tu
  - Sviluppato in Java
  - Architettura Client-Server
 
-=3. Requisiti di dominio ????????LEGGERE TEORIA, SU SLIDE CHIEDE DI SPECIFICARE ALTRE COSE??????
-== 3.1 Elementi di gioco 
- - Brick: devono esser colpiti tre volte per essere distrutti;
- - Ball: inizialmente si muove a velocità costante, può variare per effetto dei Power-Up;
- - Paddle: il suo comportamento può variare se si colpisce un Power-Up;
- - Power-Up: sono di due tipi: aumentano la velocità della Ball, invertono i comandi per muovere il paddle. 
-
-== 3.2 Gioco
- - se la pallina finisce sotto al paddle, perde una vita. Dopo tre vite perse, il gioco finisce (game over);
- - eliminati tutti i brick si passa al livello successivo;
- - power-up hanno durata di 10 sec.
+=3. Requisiti di dominio 
+ - da 1 fino ad un massimo di 4 giocatori possono giocare a Breakout.
+ - un giocatore può giocare ad una partita simultaneamente;
+ - il giocatore, nel multiplayer, può essere host o joiner, non entrambi.
