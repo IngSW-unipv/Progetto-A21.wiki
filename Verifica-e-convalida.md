@@ -1,4 +1,15 @@
-## CLASSE DI TEST
+## VERIFICA
+
+Durante tutta la durata del progetto sono stati effettuati test visivi sia su singole classi che su sottosistemi per verificare il corretto funzionamento e i risultati attesi, ogni programmatori ha eseguito test funzionali e visivi per assicurarsi che ogni singola unità di sviluppo assolva le sue funzioni seguendo i requisiti.
+
+E' stato utilizzato un Framework di Java (JUnit) per eseguire test di unità con input specifici.
+
+In particolari sono state create due classi di test:
+
+
+# 1 Classe di test 
+
+## BreakoutGameTest
 
 Nome classe: BreakoutGameTest
 
@@ -11,11 +22,13 @@ i = 3 ... 2 ... 1
 
 Il test ha successo se il controllore inoltra correttamente l'aggiornamento dei giocatori mancanti all'interfaccia grafica che deve essere aggiornata in maniera corretta.
 
-Il test fallisce se il numero di giocatori mancanti al termine del test è diverso da 1 in quando significa che gli aggiornamenti non arrivano a destinazione in maniera corretta.
+Il test fallisce se il numero di giocatori mancanti al termine del test è diverso da 1, in quando significa che gli aggiornamenti non arrivano a destinazione in maniera corretta.
 
 
 assertTrue("SUCCESS", (p.getnMissingPlayer() == 1));
 
+
+# 2
 
 
 
