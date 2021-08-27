@@ -10,16 +10,19 @@
 
 
 # 2. Requisiti non funzionali
-il sistema nel Multi-Player deve garantire un tempo di risposta real-time per tutti i giocatori connessi alla partita.  
 
 ## 2.1 Requisiti di prodotto
  - Deve avere una grafica user-friendly;
  - Gioco Free To Play;
  - Deve essere il più stabile possibile, evitando bug e perdite di connessione.
+ - Nel caso di perdita di connessione con uno o più giocatori la partita deve poter continuare senza problemi 
+   per i giocatori ancora attivi;
+
 
 ## 2.2 Requisiti organizzativi
  - Sviluppato in Java;
  - Architettura Client-Server.
+ - Architettura MVC
 
 ## 3. Requisiti di dominio 
  - Da 1 fino ad un massimo di 4 giocatori possono giocare a Breakout;
