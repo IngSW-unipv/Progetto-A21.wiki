@@ -24,7 +24,7 @@
  - Architettura Client-Server.
  - Architettura MVC
 
-## 3. Requisiti di dominio 
+# 3. Requisiti di dominio 
  - Da 1 fino ad un massimo di 4 giocatori possono giocare a Breakout;
  - Un giocatore non può giocare a più di una partita simultaneamente;
  - Il giocatore, nel multiplayer, può essere host o joiner, non entrambi.
