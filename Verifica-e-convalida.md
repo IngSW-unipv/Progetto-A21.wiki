@@ -1,13 +1,12 @@
 ## VERIFICA
 
-Durante tutta la durata del progetto sono stati effettuati test visivi sia su singole classi che su sottosistemi per verificare il corretto funzionamento e i risultati attesi, ogni programmatori ha eseguito test funzionali e visivi per assicurarsi che ogni singola unità di sviluppo assolva le sue funzioni seguendo i requisiti.
+Durante tutta la durata del progetto sono stati effettuati test visivi sia su singole classi che su sottosistemi per verificare il corretto funzionamento e i risultati attesi, ogni programmatore ha eseguito test funzionali e visivi per assicurarsi che ogni singola unità di sviluppo assolva le sue funzioni seguendo i requisiti.
 
 E' stato utilizzato un Framework di Java (JUnit) per eseguire test di unità con input specifici.
 
-In particolari sono state create due classi di test:
+In particolari è stata creata una classe di test che segue il framework:
 
-
-# 1 Classe di test 
+# Classe di test 
 
 ## BreakoutGameTest
 
@@ -27,8 +26,6 @@ Il test fallisce se il numero di giocatori mancanti al termine del test è diver
 
 assertTrue("SUCCESS", (p.getnMissingPlayer() == 1));
 
-
-# 2
 
 
 
