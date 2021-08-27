@@ -15,6 +15,7 @@
  3. Quando la partita finisce il player osserva il suo punteggio e può:
  3a.  Iniziare una nuova partita,
  3b.  Tornare al menu.
+ 3c.  Procedere con il livello successivo
 
 - Requisiti speciali:
  1. tutti i giocatori necessitano di una tastiera e mouse.
