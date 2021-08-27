@@ -1,1 +1,1 @@
-inserire il diagramma digante
+inserire il diagramma gigante
