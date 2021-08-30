@@ -1,5 +1,4 @@
 ## Elenco dei documenti
-![](https://cdn.discordapp.com/attachments/844598841008586752/879457061216325693/cropped-1600-900-379950.gif)
 * [[Visione]]: descrizione degli obiettivi generali del progetto
 * [[Requisiti]]: documentazione dei requisiti
 * [[Casi d'uso]]: elenco e descrizione dei casi d'uso
