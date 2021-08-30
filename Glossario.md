@@ -1,4 +1,3 @@
-= Glossario
 
  - Brick: "mattone", deve essere colpito tre volte per essere distrutto;
  - Ball: "pallina/palla", utilizzata per distruggere i brick e colpire i Power-Up;
