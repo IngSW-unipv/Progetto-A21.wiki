@@ -39,8 +39,7 @@
 4. L'host aspetta l'unione di altri player alla stanza di gioco,
 5. L'host avvia la partita
 6. Al termine della partita:
- 6a. I player visualizzano il punteggio totale della squadra,
- 6b. I player tornano al menù del multiplayer;
+ 6a. I player tornano al menù del multiplayer;
 
 - Requisiti speciali:
  1. requisiti single-player; 
