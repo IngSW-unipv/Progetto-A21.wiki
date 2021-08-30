@@ -1,1 +1,1 @@
-inserire il diagramma gigante
+![](https://cdn.discordapp.com/attachments/880214894337720341/881916108695801937/UML_def.png)
