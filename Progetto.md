@@ -1,5 +1,5 @@
 # Diagramma delle Classi
-![](https://cdn.discordapp.com/attachments/880214894337720341/881916108695801937/UML_def.png)
+![](https://media.discordapp.net/attachments/880214894337720341/883064691029585991/UML_client.png)
 
 # Diagramma delle Classi - Grafica
 ![](https://cdn.discordapp.com/attachments/880214894337720341/881916921207988264/uml_graphics.png)
